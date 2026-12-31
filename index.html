@@ -1280,7 +1280,7 @@
             <div class="photo reveal"><img src="yeyint.jpg" alt="Ye Yint Lwin" /></div>
         </div>
         <div class="wrap stats reveal">
-            <div class="stat"><b>4</b><span>Certifications</span></div>
+            <div class="stat"><b>5</b><span>Certifications</span></div>
             <div class="stat"><b>3</b><span>Hands-on lab platforms</span></div>
             <div class="stat"><b>Web Pentest</b><span>Main career focus</span></div>
             <div class="stat"><b>Security + AI</b><span>Current study areas</span></div>
@@ -1292,15 +1292,17 @@
             <div class="head reveal">
                 <div class="eyebrow">01 · About</div>
                 <h2>A little about me.</h2>
-                <p>Four areas I'm building my career around.</p>
+                <p>My background, and the four areas I'm building my career around.</p>
             </div>
             <div class="about">
                 <div class="card reveal">
-                    <p>I'm a Cybersecurity Master's student interested in practical security, penetration testing,
-                        programming and AI.</p>
-                    <p>I learn by doing — practicing on Hack The Box and TryHackMe, improving my Linux and networking
-                        knowledge, working with security tools and building projects that connect technology with
-                        cybersecurity.</p>
+                    <p>I'm a cybersecurity professional in training, pursuing an MSc in Cyber Security Management &
+                        Technology at Rangsit University, with a clear focus on web application penetration testing.</p>
+                    <p>My foundation combines a BSc (Hons) in Computer Science, hands-on experience as an IT Technician,
+                        and certifications across offensive and defensive security, including CEH, eJPT and BTJA.</p>
+                    <p>I sharpen my skills through practical labs on Hack The Box, TryHackMe and Hackviser, and I
+                        co-built Shellis, a platform that makes cybersecurity easier to learn. My goal is to help
+                        organizations find and fix vulnerabilities before attackers can exploit them.</p>
                 </div>
                 <div class="focus">
                     <div class="card reveal"><i class="fa-solid fa-shield-halved"></i>
@@ -1424,6 +1426,7 @@
         const $ = s => document.querySelector(s);
         const certs = [
             ["ceh.jpg", "Certified Ethical Hacker (CEH)", "EC-Council", "Validates foundational and advanced skills in ethical hacking, vulnerability assessment and penetration testing methodologies.", "https://drive.google.com/file/d/1OxLXdR0lBxFXul7Wjo_xhG0YnitJJpy1/view?usp=drive_link"],
+            ["ejpt.svg", "Junior Penetration Tester (eJPT)", "INE Security", "Practical, hands-on certification covering host and network penetration testing, assessment methodologies and web application testing.", "https://drive.google.com/file/d/1amLguDZBiBMsY-E6DGaCwgbpsByRusJ1/view?usp=drive_link"],
             ["blueteam.jpg", "Blue Team Junior Analyst (BTJA)", "Security Blue Team", "Practical defensive security: OSINT, digital forensics, vulnerability management, threat hunting and network analysis.", "https://drive.google.com/file/d/1QZmN3XbN5WBLRkmiTWm8vhON6Lkw62xJ/view?usp=drive_link"],
             ["bluefoundation.jpg", "Certified Cybersecurity Foundations", "Hackviser", "Foundational competence in cybersecurity through training modules and practical security exercises.", "https://drive.google.com/file/d/17X2LIL9WNtTDGu5eEigCatD1CiiD_oQi/view?usp=drive_link"],
             ["ccep.jpg", "Certified Cybersecurity Educator Professional (CCEP)", "Red Team Leaders", "Professional capability in cybersecurity instruction, education delivery and technical training methodologies.", "https://drive.google.com/file/d/1BC4pDYXgi7c6h-PNDTfOfw7nTwNdFn40/view?usp=drive_link"]];
@@ -1440,8 +1443,8 @@
         const fill = (id, list) => { const h = list.map(tile).join(""); $(id).innerHTML = `<div class="mtrack">${h}${h}</div>` };
         fill("#tools1", tools.slice(0, 7).concat(tools.slice(0, 7)));
         fill("#tools2", tools.slice(7).concat(tools.slice(7)).concat(tools.slice(7)).concat(tools.slice(7)));
-        const proj = [["01 · Security", "fa-shield-halved", "Cybersecurity Knowledge Platform", "A responsive platform for sharing structured cybersecurity knowledge.", ["HTML", "CSS", "JavaScript"]], ["02 · Pentest", "fa-crosshairs", "Security Lab Practice", "Hands-on penetration testing and vulnerability analysis through HTB and TryHackMe.", ["Nmap", "Burp", "Linux"]], ["03 · AI", "fa-brain", "AI for Cybersecurity", "Exploring Python, machine learning and data-driven methods for security analysis.", ["Python", "ML", "Security"]], ["04 · Programming", "fa-code", "Programming for Security", "Using Python, Bash, SQL and web technologies to build practical security projects.", ["Python", "Bash", "SQL"]]];
-        $("#proj").innerHTML = proj.map(p => `<article class="card proj reveal"><div class="top"><div class="ico" style="margin:0"><i class="fa-solid ${p[1]}"></i></div><span class="eyebrow">${p[0]}</span></div><h3>${p[2]}</h3><p>${p[3]}</p><div class="tags">${p[4].map(t => `<span class="tag">${t}</span>`).join("")}</div></article>`).join("");
+        const proj = [["01 · Security", "fa-shield-halved", "Shellis — Cybersecurity Learning Platform", "A co-founded learning platform that takes beginners from computer and networking basics to red team and blue team paths, with step-by-step courses and progress tracking.", ["Next.js", "React", "Security Education"], "https://shellis-learning.vercel.app/"], ["02 · Pentest", "fa-crosshairs", "Security Lab Practice", "Hands-on penetration testing and vulnerability analysis through HTB and TryHackMe.", ["Nmap", "Burp", "Linux"]], ["03 · AI", "fa-brain", "AI for Cybersecurity", "Exploring Python, machine learning and data-driven methods for security analysis.", ["Python", "ML", "Security"]], ["04 · Programming", "fa-code", "Programming for Security", "Using Python, Bash, SQL and web technologies to build practical security projects.", ["Python", "Bash", "SQL"]]];
+        $("#proj").innerHTML = proj.map(p => `<article class="card proj reveal"><div class="top"><div class="ico" style="margin:0"><i class="fa-solid ${p[1]}"></i></div><span class="eyebrow">${p[0]}</span></div><h3>${p[2]}</h3><p>${p[3]}</p><div class="tags">${p[4].map(t => `<span class="tag">${t}</span>`).join("")}</div>${p[5] ? `<a class="link" style="margin-top:0" href="${p[5]}" target="_blank" rel="noopener">Visit website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>` : ""}</article>`).join("");
         // theme
         const root = document.documentElement, tb = $("#themeBtn");
         const sync = () => tb.innerHTML = root.dataset.theme === "dark" ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>'; sync();
